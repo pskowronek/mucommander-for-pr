@@ -38,12 +38,14 @@ New features:
 - Support extracting password-protected (AES and ZipCrypto encrypted) zip files.
 - Support creating password-protected zip files, encrypted with AES-256.
 - Follow system appearance on supported macOS, Windows, and GNOME desktops.
+- Added 'Show folders size' to the View menu to calculate and display sizes for all folders in the active panel without selecting them first.
 
 Improvements:
 - Terminal: Font and color updates now apply instantly.
 - Support zip64 files (zip files larger than 4gb).
 - Entering a non-browsable file path into the location bar now selects the file in its parent folder instead of triggering a download.
 - S3 directories that are created by other tools and have no placeholder object can be opened.
+- After selecting a bookmark from the drive menu, focus now moves to the folder’s file table.
 
 Localization:
 -
