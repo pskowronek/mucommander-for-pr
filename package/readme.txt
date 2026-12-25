@@ -37,7 +37,7 @@ What's new since v1.6.2 ?
 New features:
 - Support extracting password-protected (AES and ZipCrypto encrypted) zip files.
 - Support creating password-protected zip files, encrypted with AES-256.
-- macOS: optional dark mode for window decorations - Preferences > Appearance: Light / Dark / Same as system.
+- macOS: optional dark mode for window decorations - Preferences > Appearance: Light / Dark / Same as system. The system setting is followed dynamically; an explicit apple.awt.application.appearance JVM property takes precedence.
 
 Improvements:
 - Terminal: Font and color updates now apply instantly.
