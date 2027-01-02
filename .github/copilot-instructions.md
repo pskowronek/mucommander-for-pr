@@ -11,7 +11,9 @@
   conversation language.
 - Aim for Google Java Style in new and changed code, even in older files. Use
   braces for new `if` statements, including single statements. Project
-  exceptions: four-space indentation and a 120-character line limit.
+  exceptions: four-space indentation and a 120-character line limit. Use the
+  Eclipse JDT formatter profile `mucommander-code-format.xml`, which encodes
+  these settings.
 - Prefer native look and feel; scope UI workarounds to affected platforms and
   look and feels. Verify relevant transitions and report manual checks honestly.
 - Update `package/readme.txt` for user-visible changes as specified in
